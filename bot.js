@@ -1,8 +1,8 @@
 const http = require("node:http");
 
-const TOKEN = process.env.TOKEN;
+const TOKEN = "9272795076:AAHQ3_WJHN9xx8_uFmKVgpoGyi81GLxIr8k";
 const ADMIN = "5197311553";
-const CARD = process.env.CARD_UZCARD;
+const CARD = "5614 6816 2129 6221 D.F";
 
 const PRODUCTS = {
   gold: { name: "🥇 Gold", price: 110, min: 15 },
